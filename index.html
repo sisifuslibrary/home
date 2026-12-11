@@ -224,7 +224,7 @@
     <div class="modal-overlay" id="visorOverlay">
         <div class="modal-contenido" id="modalContenido">
             <div class="modal-header">
-                <h2 id="visorTitulo">Visor</h2>
+                <h2 id="visorTitulo"></h2>
                 <button class="cerrar-btn" id="cerrarVisor">&times;</button>
             </div>
             <div class="modal-body" id="modalBody">
@@ -412,7 +412,7 @@
                 modalContenido.classList.add('pantalla-completa');
                 modalBody.classList.add('epub-mode');
 
-                titulo.textContent = archivoTitulo;
+                //titulo.textContent = archivoTitulo;
                 epubViewer.classList.add('activo');
 
                 mensaje.style.display = 'block';
